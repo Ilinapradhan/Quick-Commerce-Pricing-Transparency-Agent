@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+google-adk
+google-genai
+google-generativeai
+motor
+pymongo
+redis
+pybase62
+python-multipart
+python-bson
